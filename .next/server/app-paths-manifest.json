@@ -1,8 +1,0 @@
-{
-  "/page": "app/page.js",
-  "/solutions/page": "app/solutions/page.js",
-  "/solutions/labor-efficiency/page": "app/solutions/labor-efficiency/page.js",
-  "/solutions/mobile-scan/page": "app/solutions/mobile-scan/page.js",
-  "/solutions/central-kitchen/page": "app/solutions/central-kitchen/page.js",
-  "/solutions/smart-specials/page": "app/solutions/smart-specials/page.js"
-}
